@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mosaico de Medusa — Huerta de Otero</title>
+<style>
+:root{--gold:#d8b879;--dark:#201b17;--panel:#30271f;--cream:#f4e8d0}*{box-sizing:border-box}body{margin:0;height:100vh;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at top,#594331,#201b17 70%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;display:flex;justify-content:center;padding:10px}.wrap{width:min(760px,100%);height:100%;text-align:center;display:flex;flex-direction:column;justify-content:center;min-height:0}.eyebrow{letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-size:12px}.title{font-size:clamp(28px,6vw,42px);margin:8px 0}.sub{color:#d1c2a8;margin:0 auto 20px;max-width:520px;line-height:1.5}.game{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:18px;align-items:center;min-height:0}.board{width:min(100%,72vh);aspect-ratio:1;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:7px;background:#a98a56;border:2px solid #e0c58c;border-radius:8px;box-shadow:0 12px 30px #0007}.tile{border:0;border-radius:3px;cursor:pointer;position:relative;background-image:url('https://merida.es/wp-content/uploads/2026/05/mosaico-huerta-otero-escuela-barraeca-10.jpg');background-size:400% 400%;box-shadow:inset 0 0 0 1px #e6c88c88;transition:filter .12s}.tile:hover{filter:brightness(1.13)}.tile:focus-visible{outline:3px solid white;outline-offset:1px}.tile span{position:absolute;bottom:4px;right:5px;font:12px Arial;color:#fff9;text-shadow:0 1px 3px #000}.empty{background:#33281d;box-shadow:inset 0 0 14px #0008;border:1px dashed #c5a36d;cursor:default}.side{background:#30271f;border:1px solid #7d633d;border-radius:8px;padding:16px;text-align:left}.side h2{font-size:19px;color:var(--gold);margin:0 0 10px}.stats{display:flex;justify-content:space-between;margin:12px 0;padding:10px 0;border-bottom:1px solid #69543a}.btn{width:100%;padding:12px 10px;margin-top:9px;border:1px solid var(--gold);border-radius:5px;background:#c4a265;color:#241b13;font-weight:bold;font-family:inherit;font-size:15px;cursor:pointer}.btn.secondary{background:transparent;color:var(--cream)}.note{font-size:13px;line-height:1.5;color:#cbb99c;margin-top:16px}.win{display:none;margin-top:15px;padding:12px;background:#59472d;border:1px solid var(--gold);border-radius:6px;color:#ffe4a8}.source{font-size:11px;color:#aa987d;margin-top:8px;flex-shrink:0}.source a{color:#d8b879}
+.modal{position:fixed;inset:0;background:#160f0beF;z-index:10;display:flex;align-items:center;justify-content:center;padding:10px;overflow:hidden}
+.modal-card{width:min(720px,100%);max-height:100%;overflow:hidden;background:#30271f;border:1px solid #c9a765;border-radius:12px;padding:clamp(12px,2.5vh,24px);text-align:left;box-shadow:0 20px 70px #000b}
+.modal-card h2{color:#d8b879;font-size:clamp(24px,5vw,34px);margin:0 0 12px}
+.modal-card p{line-height:1.42;color:#eadcc4;margin:.65em 0}
+.modal-card img{display:block;width:100%;border-radius:7px;margin:8px 0;max-height:24vh;object-fit:contain;background:#1d1712}
+.final{display:none}
+@media(max-width:600px){
+ body{padding:7px}
+ .eyebrow{font-size:9px;letter-spacing:.12em}
+ .title{font-size:clamp(21px,5.5vw,28px);margin:3px 0 7px}
+ .game{grid-template-columns:1fr;gap:7px;justify-items:center}
+ .board{width:min(88vw,43dvh);gap:3px;padding:4px;border-radius:6px}
+ .tile span{font-size:10px;bottom:2px;right:3px}
+ .side{width:100%;display:grid;grid-template-columns:1fr 1fr;gap:0 8px;padding:8px 10px;text-align:center}
+ .side h2,.win{grid-column:1/-1;font-size:15px;margin:0 0 4px}
+ .stats{margin:2px 0;padding:4px 0;font-size:13px}
+ .btn{margin-top:5px;padding:8px 6px;font-size:13px}
+ .source{font-size:9px;line-height:1.2;margin-top:5px}
+ .modal-card h2{font-size:clamp(20px,5vw,27px);margin-bottom:7px}
+ .modal-card p{font-size:clamp(12px,3.2vw,15px);line-height:1.32;margin:.45em 0}
+ .modal-card .btn{font-size:14px;padding:9px}
+ .modal-card img{max-height:20dvh}
+}
+@media(max-height:650px) and (orientation:landscape){
+ body{padding:5px}
+ .wrap{width:100%}
+ .eyebrow{font-size:9px}
+ .title{font-size:22px;margin:2px 0 5px}
+ .game{grid-template-columns:minmax(0,1fr) 190px;gap:10px}
+ .board{width:min(68dvh,100%);gap:3px;padding:4px}
+ .side{padding:8px}
+ .side h2{font-size:15px}
+ .stats{margin:3px 0;padding:4px 0;font-size:12px}
+ .btn{padding:7px 5px;font-size:12px;margin-top:5px}
+ .source{font-size:9px;margin-top:4px}
+ .modal-card p{font-size:12px;line-height:1.25;margin:.35em 0}
+ .modal-card img{max-height:17dvh}
+}
+</style></head><body><main class="wrap"><div class="eyebrow">Mérida · Huerta de Otero</div><h1 class="title">Mosaico de Medusa</h1>
+<div class="game"><div id="board" class="board" aria-label="Игровое поле пятнашек"></div><aside class="side"><h2>Собери мозаику</h2><div class="stats"><span>Ходы</span><strong id="moves">0</strong></div><div class="stats"><span>Время</span><strong id="time">00:00</strong></div><button class="btn" id="shuffle">Перемешать заново</button><button class="btn secondary" id="reset">Начать сначала</button><div class="win" id="win">✨ Мозаика собрана!</div></aside></div><p class="source">Изображение: мозаика Медузы из Huerta de Otero, Mérida. <a href="https://merida.es/las-excavaciones-en-la-huerta-de-otero-sacan-a-la-luz-el-gran-mosaico-de-medusa-en-la-estancia-principal-de-una-esplendida-domus-romana/" target="_blank" rel="noopener">Источник — Ayuntamiento de Mérida</a></p></main>
+<section class="modal" id="intro">
+<div class="modal-card">
+<h2>Мерида — древняя Augusta Emerita</h2>
+<p>Мерида находится в Эстремадуре, на западе Испании. Римскую колонию Augusta Emerita основали в 25 году до н. э.; позднее она стала столицей провинции Лузитания. Сегодня её археологический ансамбль — один из наиболее значительных римских комплексов Испании — входит в список Всемирного наследия ЮНЕСКО с 1993 года.</p>
+<p>Здесь сохранились театр, амфитеатр, цирк, мосты, акведуки, общественные здания и римские жилые дома. Археологические раскопки продолжают открывать новые детали древнего города и его повседневной жизни.</p>
+<p>В одном из таких домов, на участке Huerta de Otero, нашли большую полихромную мозаику с Медузой. Собери её фрагменты, чтобы рассмотреть изображение целиком.</p>
+<button class="btn" id="begin">Начать игру</button>
+</div></section>
+<section class="modal final" id="final">
+<div class="modal-card">
+<h2>¡Mosaico de Medusa!</h2>
+<img src="https://merida.es/wp-content/uploads/2026/05/mosaico-huerta-otero-escuela-barraeca-10.jpg" alt="Полная римская мозаика Медузы из Huerta de Otero">
+<p>Эта полихромная мозаика украшала одну из главных комнат римского дома (domus) в археологической зоне Huerta de Otero, на западе Мериды. Её площадь — около 30 м². В центре изображена голова Медузы в восьмиугольном медальоне.</p>
+<p>В четырёх углах размещены павлины, символизирующие времена года. Орнамент дополняют цветочные мотивы, птицы, рыбы и маски. Образ Медузы часто использовали в римских мозаичных полах II века н. э. как защитный символ для обитателей дома.</p>
+<p>Мозаика была раскрыта в ходе археологических работ на Huerta de Otero, проводившихся в 2019–2023 годах. Точная датировка именно этой мозаики в опубликованной справке не указана.</p>
+<button class="btn" id="again">Сыграть ещё раз</button>
+<p class="source">Сведения: Ayuntamiento de Mérida · <a href="https://merida.es/las-excavaciones-en-la-huerta-de-otero-sacan-a-la-luz-el-gran-mosaico-de-medusa-en-la-estancia-principal-de-una-esplendida-domus-romana/" target="_blank" rel="noopener">официальная справка о находке</a></p>
+</div></section>
+<script>
+const board=document.getElementById('board'),movesEl=document.getElementById('moves'),timeEl=document.getElementById('time'),winEl=document.getElementById('win');let state=[],moves=0,start=0,timer=null,won=false;
+function neighbors(i){let a=[];if(i%4)a.push(i-1);if(i%4<3)a.push(i+1);if(i>=4)a.push(i-4);if(i<12)a.push(i+4);return a}
+function solved(){return state.every((v,i)=>v===(i===15?0:i+1))}
+function shuffle(){
+  // Fisher–Yates random permutation, then parity correction to guarantee solvability.
+  state=Array.from({length:16},(_,i)=>i===15?0:i+1);
+  for(let i=state.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[state[i],state[j]]=[state[j],state[i]];}
+  let inversions=0;
+  for(let i=0;i<16;i++)for(let j=i+1;j<16;j++)if(state[i]&&state[j]&&state[i]>state[j])inversions++;
+  const blankRowFromBottom=4-Math.floor(state.indexOf(0)/4);
+  if((inversions+blankRowFromBottom)%2===0){[state[0],state[1]]=[state[1],state[0]];}
+  if(solved()){[state[0],state[1]]=[state[1],state[0]];}
+  moves=0;won=false;start=Date.now();winEl.style.display='none';movesEl.textContent='0';render();if(timer)clearInterval(timer);timer=setInterval(updateTime,1000);updateTime()
+}
+function render(){board.innerHTML='';state.forEach((v,i)=>{let b=document.createElement('button');b.className='tile'+(v===0?' empty':'');b.setAttribute('aria-label',v?`Плитка ${v}`:'Пустая клетка');if(v){let r=Math.floor((v-1)/4),c=(v-1)%4;b.style.backgroundPosition=`${c*100/3}% ${r*100/3}%`;b.innerHTML=`<span>${v}</span>`;b.addEventListener('click',()=>move(i));}else{b.disabled=true;b.setAttribute('aria-label','Пустая клетка')}board.appendChild(b)})}
+function move(i){if(won)return;let blank=state.indexOf(0);if(!neighbors(blank).includes(i))return;[state[blank],state[i]]=[state[i],state[blank]];moves++;movesEl.textContent=moves;render();if(solved()){won=true;winEl.style.display='block';clearInterval(timer);document.getElementById('final').style.display='flex'}}
+function updateTime(){let s=Math.floor((Date.now()-start)/1000);timeEl.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+document.getElementById('begin').addEventListener('click',()=>{document.getElementById('intro').style.display='none';shuffle()});
+document.getElementById('again').addEventListener('click',()=>{document.getElementById('final').style.display='none';shuffle()});
+document.getElementById('shuffle').addEventListener('click',shuffle);document.getElementById('reset').addEventListener('click',()=>{state=Array.from({length:15},(_,i)=>i+1).concat(0);moves=0;won=false;start=Date.now();winEl.style.display='none';movesEl.textContent='0';render();if(timer)clearInterval(timer);timer=setInterval(updateTime,1000);updateTime()});
+</script></body></html>
